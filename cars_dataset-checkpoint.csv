@@ -1,0 +1,21 @@
+Car_ID,Brand,Model,Year,Fuel_Type,Engine_CC,Horsepower,Mileage_km,Seats,Transmission
+1,Toyota,Camry,2022,Petrol,2487,203,25000,5,Automatic
+2,Honda,City,2023,Petrol,1498,119,18000,5,Manual
+3,Hyundai,Creta,2024,Diesel,1493,113,22000,5,Automatic
+4,Maruti,Swift,2023,Petrol,1197,88,12000,5,Manual
+5,Tata,Nexon,2024,Petrol,1199,118,15000,5,Manual
+6,Kia,Seltos,2022,Diesel,1493,113,28000,5,Automatic
+7,Mahindra,XUV700,2023,Diesel,2198,182,20000,7,Automatic
+8,Volkswagen,Virtus,2023,Petrol,1498,148,17000,5,Automatic
+9,Ford,EcoSport,2020,Petrol,1497,121,45000,5,Manual
+10,BMW,3 Series,2022,Petrol,1998,255,30000,5,Automatic
+11,Audi,A4,2021,Petrol,1984,187,35000,5,Automatic
+12,Mercedes-Benz,C-Class,2023,Petrol,1496,167,16000,5,Automatic
+13,Renault,Kwid,2022,Petrol,999,67,27000,5,Manual
+14,Nissan,Magnite,2024,Petrol,999,98,9000,5,Manual
+15,MG,Hector,2023,Diesel,1956,168,19000,5,Automatic
+16,Hyundai,i20,2022,Petrol,1197,87,24000,5,Manual
+17,Tata,Punch,2024,Petrol,1199,86,7000,5,Manual
+18,Maruti,Baleno,2023,Petrol,1197,88,14000,5,Automatic
+19,Kia,Sonet,2022,Diesel,1493,113,26000,5,Manual
+20,Mahindra,Thar,2024,Diesel,2184,130,8000,4,Manual
